@@ -16,6 +16,8 @@
 * /function mmo:commands/mmo_gamerules
 
 # **Gamerules**
+When disabling skills it will disable **Loot, and Effects** from that skill and reset it to default vanilla.
+
 * **Attack**, Enabled by default:
 * **Defense**, Enabled by default:
 * **Cooking**, Enabled by default:
@@ -25,4 +27,4 @@
 * **Hunter**, Enabled by default:
 * **Mining**, Enabled by default:
 * **Woodcutting**, Enabled by default:
-* **Hitpoints**, Enabled by default - Sets players HP to 3 hearts.
+* **Hitpoints**, Enabled by default - Sets players HP to 3 hearts. When disabled, sets players HP to 10 hearts. 
