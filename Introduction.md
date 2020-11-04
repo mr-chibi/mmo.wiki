@@ -1,1 +1,1 @@
-Welcome to the mmo wiki!
+hello world
