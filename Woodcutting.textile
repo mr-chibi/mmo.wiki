@@ -1,0 +1,30 @@
+<p>When holding a axe in their hands chopping trees to gain experience.</p>
+
+<table border="0" cellpadding="2">
+<tr>
+<th>Minecraft ID</th><th>Exp Gained</th></tr>
+
+<tr align="center">
+<td>minecraft:oak_log</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:spruce_log</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:birch_log</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:jungle</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:acacia_log</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:dark_oak_log</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:crimson_stem</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:warped_stem</td><td>10</td></tr>
+</table>
