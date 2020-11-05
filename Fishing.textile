@@ -1,0 +1,1 @@
+<p>Players casting their fishing rod only gain expereince when catching a fish. Loot is NOT included only fish.</p>
