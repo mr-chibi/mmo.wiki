@@ -16,7 +16,7 @@
 <tr align="center">
 <td>minecraft:mycelium</td><td>7</td><td>False</td></tr>
 
-<tr class="text-center">
+<tr align="center">
 <td>minecraft:gravel</td><td>7</td><td>False</td></tr>
 
 <tr align="center">
