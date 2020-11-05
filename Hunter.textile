@@ -1,0 +1,90 @@
+<p>When players hunt and kill mobs for experience there hunter level increases.</p>
+
+<table border="0" width="50%" cellpadding="2">
+<tr>
+<th>Minecraft Mob</th><th>Exp Gained</th><th>Chance</th></tr>
+
+<tr align="center">
+<td>minecraft:player</td><td>10</td><td>N/A</td></tr>
+
+<tr align="center">
+<td>minecraft:creeper</td><td>7</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:skeleton</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:stray</td><td>7</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:zombie</td><td>4</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:zombie_villager</td><td>4</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:husk</td><td>4</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:drown</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:spider</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:cave_spider</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:slime</td><td>8</td><td>0.025</td></tr>
+						
+<tr align="center">
+<td>minecraft:phantom</td><td>10</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:guardian</td><td>5</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:elder_guardian</td><td>10</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:ravager</td><td>9</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:pillager</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:evoker</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:vindicator</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:witch</td><td>7</td><td>0.025</td></tr>
+						
+<tr align="center">
+<td>minecraft:piglin</td><td>6</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:ghast</td><td>5</td><td>0.025</td></tr>
+						
+<tr align="center">
+<td>minecraft:wither_skeleton</td><td>7</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:blaze</td><td>5</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:magma_cube</td><td>5</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:enderman</td><td>8</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:shulker</td><td>9</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:ender_dragon</td><td>400</td><td>0.025</td></tr>
+
+<tr align="center">
+<td>minecraft:wither</td><td>200</td><td>0.025</td></tr>
+</table>
