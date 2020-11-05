@@ -1,8 +1,8 @@
 # User Individual Settings
-* /trigger mmo_help - Displays list of helpful mmo commands.
-* /trigger mmo_menu - Displays a list a menu of options such as, "[Help], [Statistics], [Settings], [Gamerules]"
-* /trigger mmo_stats - Displays a list of players experience for each skill set.
-* /trigger mmo_user_setting - Displays a list of settings for user to enable such as, "[Sounds], [Hunter], [Mining], [Exp]"
+* **/trigger mmo_help** - Displays list of helpful mmo commands.
+* **/trigger mmo_menu** - Displays a list a menu of options such as, "[Help], [Statistics], [Settings], [Gamerules]"
+* **/trigger mmo_stats** - Displays a list of players experience for each skill set.
+* **/trigger mmo_user_setting** - Displays a list of settings for user to enable such as, "[Sounds], [Hunter], [Mining], [Exp]"
 
 ### **Users Settings**
 * **/trigger mmo_user_setting** — Displays a list of settings to edit individally.
