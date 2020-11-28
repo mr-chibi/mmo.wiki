@@ -11,7 +11,7 @@
 <td>minecraft:carrot</td><td>7</td></tr>
 
 <tr align="center">
-<td>minecraft:potatoe</td><td>7</td></tr>
+<td>minecraft:potato</td><td>7</td></tr>
 
 <tr align="center">
 <td>minecraft:berries</td><td>7</td></tr>
@@ -27,4 +27,30 @@
 
 <tr align="center">
 <td>minecraft:nether_warts</td><td>8</td></tr>
+</table>
+
+<h2>Loot Tables</h2>
+<p>Farming now has requirements to get more crops with a chance of getting crops doubled!</p>
+
+<table border="0" width="50%" cellpadding="2">
+<tr>
+<th>Minecraft ID</th><th>Level Requirements</th></tr>
+
+<tr align="center">
+<td>minecraft:wheat</td><td>5</td></tr>
+
+<tr align="center">
+<td>minecraft:carrot</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:potato</td><td>15</td></tr>
+
+<tr align="center">
+<td>minecraft:berries</td><td>20</td></tr>
+
+<tr align="center">
+<td>minecraft:beetroot</td><td>25</td></tr>
+
+<tr align="center">
+<td>minecraft:nether_warts</td><td>30</td></tr>
 </table>
