@@ -46,4 +46,11 @@ When disabling skills it will disable **Loot, and Effects** from that skill and 
 <br>Grants players haste at level 10.
 
 * **Hitpoints**, Enabled by default:
-<br>Sets players HP to 3 hearts. When disabled, sets players HP to 10 hearts. 
+<br>Sets players HP to 3 hearts. When disabled, sets players HP to 10 hearts.
+
+## Disabling 3 heart mode Difficulity:
+
+1. **/trigger mmo_menu**
+2. Select [​gamerules]
+3. Select [​Next]
+4. Click **[​Disable Skill]** for **Hitpoints** and it shall fix it.
