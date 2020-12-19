@@ -1,1 +1,85 @@
-<p>Players casting their fishing rod only gain expereince when catching a fish. Loot is NOT included only fish.</p>
+<h2>Fishing Experence</h2>
+<p>Players casting their fishing rod only gain expereince when catching a fish.</p>
+
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Exp</th></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>25</td></tr>
+
+<tr align="center">
+<td>minecraft:salmon</td><td>50</td></tr>
+
+<tr align="center">
+<td>minecraft:tropical_fish</td><td>75</td></tr>
+
+<tr align="center">
+<td>minecraft:pufferfish</td><td>100</td></tr>
+</table>
+
+<h2>Cod Loot</h2>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Loot</th></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>minecraft:scute</td></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>2 raw cod, 1 gold nugget (Coins)</td></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>5 cooked cod, 4 cookies</td></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>2 cooked cod, 3 spectral arrows, 1 Experience bottle</td></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>3 sea grass, 3 cooked cod, 1 heart of the sea</td></tr>
+</table>
+
+
+<h2>Salmon Loot</h2>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Loot</th></tr>
+
+<tr align="center">
+<td>minecraft:salmon</td><td>1 gold nugget (Coins)</td></tr>
+
+<tr align="center">
+<td>minecraft:salmon</td><td>1 raw salmon</td></tr>
+
+<tr align="center">
+<td>minecraft:salmon</td><td>3 cobweb, 4 zombie flesh</td></tr>
+
+<tr align="center">
+<td>minecraft:salmon</td><td>4 seagrass, 2 sea pickles, 2 bubble coral</td></tr>
+</table>
+
+
+<h2>Tropical Fish Loot</h2>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Loot</th></tr>
+
+<tr align="center">
+<td>minecraft:tropical_fish</td><td>minecraft:iron_nugget</td></tr>
+
+<tr align="center">
+<td>minecraft:tropical_fish</td><td>minecraft:tropical_fish</td></tr>
+</table>
+
+
+<h2>Pufferfish Loot</h2>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Loot</th></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>minecraft:pufferfish</td></tr>
+
+<tr align="center">
+<td>minecraft:cod</td><td>minecraft:experience_bottle</td></tr>
+</table>
