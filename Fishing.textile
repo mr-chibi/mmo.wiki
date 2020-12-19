@@ -78,8 +78,8 @@
 <th>Type of Fish</th><th>Loot</th></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>minecraft:pufferfish</td></tr>
+<td>minecraft:pufferfish</td><td>minecraft:pufferfish</td></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>minecraft:experience_bottle</td></tr>
+<td>minecraft:pufferfish</td><td>minecraft:experience_bottle</td></tr>
 </table>
