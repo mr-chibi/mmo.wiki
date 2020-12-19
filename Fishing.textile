@@ -12,10 +12,10 @@
 <td>minecraft:salmon</td><td>50</td></tr>
 
 <tr align="center">
-<td>minecraft:tropical_fish</td><td>75</td></tr>
+<td>minecraft:pufferfish</td><td>75</td></tr>
 
 <tr align="center">
-<td>minecraft:pufferfish</td><td>100</td></tr>
+<td>minecraft:tropical_fish</td><td>100</td></tr>
 </table>
 
 <h2>Cod Loot</h2>
