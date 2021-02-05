@@ -28,3 +28,16 @@
 <tr align="center">
 <td>minecraft:warped_stem</td><td>10</td></tr>
 </table>
+
+
+<h3>Abilities</h3>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Effect</th><th>Amplifer</th><th>Level</th></tr>
+
+<tr align="center">
+<td>minecraft:haste</td><td>I</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:haste</td><td>II</td><td>20</td></tr>
+</table>
