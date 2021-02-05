@@ -1,5 +1,4 @@
 <p>When players hunt and kill mobs for experience there hunter level increases.</p>
-
 <table border="0">
 <tr>
 <th>Minecraft Mob</th><th>Exp Gained</th><th>Chance</th></tr>
