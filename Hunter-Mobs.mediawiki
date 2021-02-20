@@ -1,7 +1,6 @@
 <h1>Hunter Mob RNG</h1>
-<p>When encountering random Mob, they'll have a chance at becoming a custom entity.<br>
-They can become powerful or weak all depending on Players, hunter level.<br>
-The higher level more dangerous it gets!</p>
+<p>When encountering random mob, the mob will have a chance at becoming a custom entity.<br>
+They can be powerful or weak depending on players' hunting level. The higher the level, the more dangerous the mob gets!</p>
 
 <h2>Skeleton Solider</h2>
 <ul>
