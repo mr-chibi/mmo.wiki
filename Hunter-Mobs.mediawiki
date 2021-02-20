@@ -43,7 +43,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 <ul>
 <li>Lvl: 6</li>
 <li>HP: 45</li>
-<li>Resistance</li>
+<li>Resistance II</li>
 <li>Fire Resistance</li>
 <li><b>Abilities:</b>
 <ul>
