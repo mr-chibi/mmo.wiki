@@ -37,7 +37,6 @@ They can be powerful or weak depending on players' hunting level. The higher the
 <li>Lvl: 2</li>
 <li>HP: 15</li>
 <li>Fire Resistance</li>
-<li><b>Abilities:</b>
 </ul>
 
 <h2>Zombie Armored Goblin</h2>
