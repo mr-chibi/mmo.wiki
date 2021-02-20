@@ -1,4 +1,5 @@
 <h2>Fishing Loot Chances</h2>
+<p>The more you fish the higher your chances increase for common loot, uncommon and even rare a bit tough to get, but it's possible!</p>
 
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
