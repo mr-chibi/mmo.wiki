@@ -1,5 +1,27 @@
+<h2>Fishing Loot Chances</h2>
+
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Type of Fish</th><th>Level</th></tr>
+
+<tr align="center">
+<td>Common Loot</td><td>1-9</td></tr>
+
+<tr align="center">
+<td>Common Treasure</td><td>1-9</td></tr>
+
+<tr align="center">
+<td>Uncommon Treasure</td><td>10-19</td></tr>
+
+<tr align="center">
+<td>Rare Treasure</td><td>20-29</td></tr>
+
+<tr align="center">
+<td>Rare Uncommon Treasure</td><td>30 or more..</td></tr>
+</table>
+
 <h2>Fishing Experence</h2>
-<p>Players casting their fishing rod only gain expereince when catching a fish.</p>
+<p>Players casting their fishing rod only gain experience when catching a fish.</p>
 
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
