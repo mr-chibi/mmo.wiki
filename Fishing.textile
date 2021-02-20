@@ -21,67 +21,76 @@
 <h2>Cod Loot</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
-<th>Type of Fish</th><th>Loot</th></tr>
+<th>Type of Fish</th><th>Loot</th><th>Loot type</th></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>minecraft:scute</td></tr>
+<td>minecraft:cod</td><td>1 raw cod</td><td>Common</td></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>2 raw cod, 1 gold nugget (Coins)</td></tr>
+<td>minecraft:cod</td><td>3 raw cod</td><td>Common Treasure Chest</td></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>5 cooked cod, 4 cookies</td></tr>
+<td>minecraft:cod</td><td>3 raw cod, 3 cobwebs, 3 bones</td><td>Uncommon Cod Treasure Chest</td></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>2 cooked cod, 3 spectral arrows, 1 Experience bottle</td></tr>
+<td>minecraft:cod</td><td>5 raw cod, 3 spectral arrows, 1 bottle o' enchanting</td><td>Rare Cod Treasure Chest</td></tr>
 
 <tr align="center">
-<td>minecraft:cod</td><td>3 sea grass, 3 cooked cod, 1 heart of the sea</td></tr>
+<td>minecraft:cod</td><td>3 sea grass, 5 raw cod, 1 heart of the sea</td><td>Rare Uncommon Treasure Chest</td></tr>
 </table>
 
 
 <h2>Salmon Loot</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
-<th>Type of Fish</th><th>Loot</th></tr>
+<th>Type of Fish</th><th>Loot</th><th>Loot type</th></tr>
 
 <tr align="center">
-<td>minecraft:salmon</td><td>1 gold nugget (Coins)</td></tr>
+<td>minecraft:salmon</td><td>1 raw salmon</td><td>Common Loot</td></tr>
 
 <tr align="center">
-<td>minecraft:salmon</td><td>1 raw salmon</td></tr>
+<td>minecraft:salmon</td><td>3 raw salmon</td><td>Common Treasure Chest</td></tr>
 
 <tr align="center">
-<td>minecraft:salmon</td><td>3 cobweb, 4 zombie flesh</td></tr>
+<td>minecraft:salmon</td><td>4 raw salmon, 2 sea pickles, 2 sea grass, 2 bubble coral</td><td>Uncommon Treasure Chest</td></tr>
 
 <tr align="center">
-<td>minecraft:salmon</td><td>4 seagrass, 2 sea pickles, 2 bubble coral</td></tr>
+<td>minecraft:salmon</td><td>4 rotten flesh, 3 cobwebs</td><td>Rare Treasure Chest</td></tr>
 </table>
 
 
 <h2>Tropical Fish Loot</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
-<th>Type of Fish</th><th>Loot</th></tr>
+<th>Type of Fish</th><th>Loot</th><th>Loot Type</th></tr>
 
 <tr align="center">
-<td>minecraft:tropical_fish</td><td>minecraft:iron_nugget</td></tr>
+<td>minecraft:tropical_fish</td><td>1 raw tropical fish</td><td>Common Loot</td></tr>
 
 <tr align="center">
-<td>minecraft:tropical_fish</td><td>minecraft:tropical_fish</td></tr>
+<td>minecraft:tropical_fish</td><td>3 raw tropical fish</td><td>Common Treasure Chest</td></tr>
+
+<tr align="center">
+<td>minecraft:tropical_fish</td><td>4 raw tropical fish, 2 iron ingots, 2 diamonds, 2 sea grass</td><td>Rare Treasure Chest</td></tr>
 </table>
 
 
 <h2>Pufferfish Loot</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
-<th>Type of Fish</th><th>Loot</th></tr>
+<th>Type of Fish</th><th>Loot</th><th>Loot Type</th></tr>
 
 <tr align="center">
-<td>minecraft:pufferfish</td><td>minecraft:pufferfish</td></tr>
+<td>minecraft:pufferfish</td><td>1 raw pufferfish</td><td>Common Loot</td></tr>
 
 <tr align="center">
-<td>minecraft:pufferfish</td><td>minecraft:experience_bottle</td></tr>
+<td>minecraft:pufferfish</td><td>3 raw pufferfish</td>Common Treasure Chest<td>Common Treasure Chest</td></tr>
+
+<tr align="center">
+<td>minecraft:pufferfish</td><td>4 raw pufferfish, 2 sea grass, 2 gold ingots, 2 tube coral blocks</td><td>Uncommon Treasure Chest</td></tr>
+
+<tr align="center">
+<td>minecraft:pufferfish</td><td>1 bottle o' enchanting</td><td>Rare Treasure</td></tr>
 </table>
 
 
