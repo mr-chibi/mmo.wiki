@@ -1,0 +1,51 @@
+<h1>Hunter Mob RNG</h1>
+<p>When encountering random Mob, they'll have a chance at becoming a custom entity.<br>
+They can become powerful or weak all depending on Players, hunter level.<br>
+The higher level more dangerous it gets!</p>
+
+<h2>Skeleton Solider</h2>
+<ul>
+<li>HP: 15</li>
+<li>Resistance II</li>
+<li>Fire Resistance</li>
+</ul>
+
+<h2>Skeleton Archer</h2>
+<ul>
+<li>HP: 30</li>
+<li>Resistance II</li>
+<li>Fire Resistance</li>
+</ul>
+
+<h2>Skeleton Knight</h2>
+<ul>
+<li>HP: 45</li>
+<li>Fire Resistance</li>
+<li><b>Abilities:</b>
+<ul>
+<li>0-100 ticks: slowness</li>
+<li>100-200 ticks: speed and strength I</li>
+<li>200-300 ticks: regeneration</li>
+</ul>
+</li>
+</ul>
+
+<h2>Zombie Goblin</h2>
+<ul>
+<li>HP: 15</li>
+<li>Fire Resistance</li>
+<li><b>Abilities:</b>
+</ul>
+
+<h2>Zombie Armored Goblin</h2>
+<ul>
+<li>HP: 45</li>
+<li>Resistance</li>
+<li>Fire Resistance</li>
+<li><b>Abilities:</b>
+<ul>
+<li>0-100 ticks: regeneration</li>
+</ul>
+</li>
+</ul>
+
