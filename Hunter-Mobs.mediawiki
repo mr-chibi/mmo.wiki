@@ -4,6 +4,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 
 <h2>Skeleton Solider</h2>
 <ul>
+<li>Lvl: 2</li>
 <li>HP: 15</li>
 <li>Resistance II</li>
 <li>Fire Resistance</li>
@@ -11,6 +12,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 
 <h2>Skeleton Archer</h2>
 <ul>
+<li>Lvl: 4</li>
 <li>HP: 30</li>
 <li>Resistance II</li>
 <li>Fire Resistance</li>
@@ -18,6 +20,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 
 <h2>Skeleton Knight</h2>
 <ul>
+<li>Lvl: 6</li>
 <li>HP: 45</li>
 <li>Fire Resistance</li>
 <li><b>Abilities:</b>
@@ -31,6 +34,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 
 <h2>Zombie Goblin</h2>
 <ul>
+<li>Lvl: 2</li>
 <li>HP: 15</li>
 <li>Fire Resistance</li>
 <li><b>Abilities:</b>
@@ -38,6 +42,7 @@ They can be powerful or weak depending on players' hunting level. The higher the
 
 <h2>Zombie Armored Goblin</h2>
 <ul>
+<li>Lvl: 6</li>
 <li>HP: 45</li>
 <li>Resistance</li>
 <li>Fire Resistance</li>
