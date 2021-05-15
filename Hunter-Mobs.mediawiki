@@ -6,35 +6,42 @@ They can be powerful or weak depending on players' hunting level. The higher the
 <ul>
 <li>Lvl: 2</li>
 <li>HP: 15</li>
-<li>Summon Command: /execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_2</li>
 </ul>
 
 <ul>
 <b>Effects</b>:
 <li>Resistance II</li>
 <li>Fire Resistance</li>
-<li>Summon Command: </li>
+</ul>
+
+<h3>Summon command</h3>
+<ul>
+<li>/summon minecraft:skeleton ~ ~ ~ </li>
+<li>/execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_2</li>
 </ul>
 
 <h2>Skeleton Archer</h2>
 <ul>
 <li>Lvl: 4</li>
 <li>HP: 30</li>
-<li>Summon Command: /execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_4</li>
 </ul>
 
 <ul>
 <b>Effects</b>:
 <li>Resistance II</li>
 <li>Fire Resistance</li>
-<li>Summon Command: </li>
+</ul>
+
+<h3>Summon command</h3>
+<ul>
+<li>/summon minecraft:skeleton ~ ~ ~ </li>
+<li>/execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_4</li>
 </ul>
 
 <h2>Skeleton Knight</h2>
 <ul>
 <li>Lvl: 6</li>
 <li>HP: 45</li>
-<li>Summon Command: /execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_6</li>
 </ul>
 
 <ul>
@@ -50,11 +57,16 @@ They can be powerful or weak depending on players' hunting level. The higher the
 </ul>
 
 
+<h3>Summon command</h3>
+<ul>
+<li>/summon minecraft:skeleton ~ ~ ~ </li>
+<li>/execute as @e[type=minecraft:skeleton,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/skeletons/data/lvl_6</li>
+</ul>
+
 <h2>Zombie Goblin</h2>
 <ul>
 <li>Lvl: 2</li>
 <li>HP: 15</li>
-<li>Summon Command: /execute as @e[type=minecraft:zombie,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/zombies/data/lvl_2</li>
 </ul>
 
 <ul>
@@ -62,11 +74,16 @@ They can be powerful or weak depending on players' hunting level. The higher the
 <li>Fire Resistance</li>
 </ul>
 
+<h3>Summon command</h3>
+<ul>
+<li>/summon minecraft:zombie ~ ~ ~ </li>
+<li>/execute as @e[type=minecraft:zombie,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/zombies/data/lvl_2</li>
+</ul>
+
 <h2>Zombie Armored Goblin</h2>
 <ul>
 <li>Lvl: 6</li>
 <li>HP: 45</li>
-<li>Summon Command: /execute as @e[type=minecraft:zombie,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/zombies/data/lvl_6</li>
 </ul>
 
 <ul>
@@ -78,4 +95,10 @@ They can be powerful or weak depending on players' hunting level. The higher the
 <li><b>Abilities:</b>
 <ul>
 <li>0-100 ticks: regeneration</li>
+</ul>
+
+<h3>Summon command</h3>
+<ul>
+<li>/summon minecraft:zombie ~ ~ ~ </li>
+<li>/execute as @e[type=minecraft:zombie,limit=1] at @s if entity @p[distance=0..15] run function mmo_hunter:entities/zombies/data/lvl_6</li>
 </ul>
