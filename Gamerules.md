@@ -1,38 +1,46 @@
-When disabling skills it will disable **Loot, and Effects** from that skill and reset it to default vanilla.
+## How to get to gamerules:
+To toggle the mmo gamerules do the follow commands below:
+1. /trigger mmo_menu
+2. Select, [Gamerules] (Servers OP's can only access this command):
 
-* **Attack**, Enabled by default
-<br>Grants players strength at level 10.
+## Global Gamerules:
+* **Hard Mode** Disabled by default. 
+<br>_(Disabling this puts players hearts, back to default 20 health.)_
 
-* **Defense**, Enabled by default: 
-<br>Grants players resistance at level 20.
+* **Hunter Mobs** Disabled by default. 
+<br>_(Removes custom mobs from hunter)_
 
-* **Cooking**, Enabled by default: 
-<br>Grants players effects and recipes to unlock.
+## Global Loot Gamerules:
+* **Excavation Loot** Enabled by default. 
+<br>_(Removes loot table while player is shoveling.)_
 
-* **Excavation**, Enabled by default: 
-<br>Grants players find loot while excavating.
+* **Mining Loot** Enabled by default. 
+<br>_(Removes loot table while player is mining.)_
 
-* **Farming**, Enabled by default: 
-<br>Grants no effects nor, loot.
+* **Hunter Loot** Enabled by default. 
+<br>_(Removes loot table while player is killing mobs.)_
 
-* **Fishing**, Enabled by default: 
-<br>Grants no effects nor, loot.
+## Global Abilities:
+* **Agility Ability** Enabled by default. 
+<br>_(Removes abilities: ['speed'] if disabled.)_
 
-* **Hunter**, Enabled by default: 
-<br>Grants players glow effect at level 10.
+* **Attack Ability** Enabled by default. 
+<br>_(Removes abilities: ['strength'] if disabled.)_
 
-* **Mining**, Enabled by default: 
-<br>Grants players haste at level 10 and many more.
+* **Defense Ability** Enabled by default. 
+<br>_(Removes abilities: ['resistance'] if disabled.)_
 
-* **Woodcutting**, Enabled by default: 
-<br>Grants players haste at level 10.
+* **Excavation Ability** Enabled by default. 
+<br>_(Removes abilities: ['haste'] if disabled.)_
 
-* **Hitpoints**, Enabled by default:
-<br>Sets players HP to 3 hearts. When disabled, sets players HP to 10 hearts.
+* **Fishing Ability** Enabled by default. 
+<br>_(Removes abilities: ['luck'] if disabled.)_
 
-## Disabling 3 heart mode Difficulity:
+* **Hunter Ability** Enabled by default. 
+<br>_(Removes abilities: ['glowing effect on mobs'] if disabled.)_
 
-1. **/trigger mmo_menu**
-2. Select [​gamerules]
-3. Select [​Next]
-4. Click **[​Disable Skill]** for **Hitpoints** and it shall fix it.
+* **Mining Ability** Enabled by default. 
+<br>_(Removes abilities: ['haste', 'smelt mining'] if disabled.)_
+
+* **Woodcutting Ability** Enabled by default. 
+<br>_(Removes abilities: ['haste'] if disabled.)_
