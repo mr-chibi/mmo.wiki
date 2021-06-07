@@ -20,43 +20,43 @@
 <h2>Smithing Crafting armor</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
-<th>Minecraft ID</th><th>Exp Gained</th><th>Stack EXP</th></tr>
+<th>Minecraft ID</th><th>Exp Gained</th></tr>
 
 <tr align="center">
-<td>minecraft:iron_helmet</td><td>100</td><td>N/A</td></tr>
+<td>minecraft:iron_helmet</td><td>100</td></tr>
 
 <tr align="center">
-<td>minecraft:iron_chestplate</td><td>160</td><td>N/A</td></tr>
+<td>minecraft:iron_chestplate</td><td>160</td></tr>
 
 <tr align="center">
-<td>minecraft:iron_leggings</td><td>140</td><td>N/A</td></tr>
+<td>minecraft:iron_leggings</td><td>140</td></tr>
 
 <tr align="center">
-<td>minecraft:iron_boots</td><td>80</td><td>N/A</td></tr>
-
-
-<tr align="center">
-<td>minecraft:golden_helmet</td><td>75</td><td>N/A</td></tr>
-
-<tr align="center">
-<td>minecraft:golden_chestplate</td><td>120</td><td>N/A</td></tr>
-
-<tr align="center">
-<td>minecraft:golden_leggings</td><td>105</td><td>N/A</td></tr>
-
-<tr align="center">
-<td>minecraft:golden_boots</td><td>60</td><td>1920</td></tr>
+<td>minecraft:iron_boots</td><td>80</td></tr>
 
 
 <tr align="center">
-<td>minecraft:diamond_helmet</td><td>125</td><td>N/A</td></tr>
+<td>minecraft:golden_helmet</td><td>75</td></tr>
 
 <tr align="center">
-<td>minecraft:diamond_chestplate</td><td>200</td><td>N/A</td></tr>
+<td>minecraft:golden_chestplate</td><td>120</td></tr>
 
 <tr align="center">
-<td>minecraft:diamond_leggings</td><td>175</td><td>N/A</td></tr>
+<td>minecraft:golden_leggings</td><td>105</td></tr>
 
 <tr align="center">
-<td>minecraft:diamond_boots</td><td>100</td><td>N/A</td></tr>
+<td>minecraft:golden_boots</td><td>60</td></tr>
+
+
+<tr align="center">
+<td>minecraft:diamond_helmet</td><td>125</td></tr>
+
+<tr align="center">
+<td>minecraft:diamond_chestplate</td><td>200</td></tr>
+
+<tr align="center">
+<td>minecraft:diamond_leggings</td><td>175</td></tr>
+
+<tr align="center">
+<td>minecraft:diamond_boots</td><td>100</td></tr>
 </table>
