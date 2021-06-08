@@ -16,6 +16,9 @@
 <td>minecraft:gold_ore</td><td>10</td><td>Yes</td></tr>
 
 <tr align="center">
+<td>minecraft:copper_ore</td><td>8</td><td>Yes</td></tr>
+
+<tr align="center">
 <td>minecraft:lapis_ore</td><td>10</td><td>No</td></tr>
 
 <tr align="center">
@@ -26,6 +29,31 @@
 
 <tr align="center">
 <td>minecraft:diamond_ore</td><td>12</td><td>No</td></tr>
+
+
+<tr align="center">
+<td>minecraft:deepslate_coal_ore</td><td>14</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_iron_ore</td><td>18</td><td>Yes</td></tr>
+						
+<tr align="center">
+<td>minecraft:deepslate_gold_ore</td><td>20</td><td>Yes</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_copper_ore</td><td>16</td><td>Yes</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_lapis_ore</td><td>15</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_emerald_ore</td><td>30</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_redstone_ore</td><td>16</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate_diamond_ore</td><td>24</td><td>No</td></tr>
 
 <tr align="center">
 <td>minecraft:stone</td><td>6</td><td>No</td></tr>
@@ -41,6 +69,24 @@
 
 <tr align="center">
 <td>minecraft:obsidian</td><td>10</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:dripstone_block</td><td>12</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:deepslate</td><td>12</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:calcite</td><td>12</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:tuff</td><td>12</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:smooth_basalt</td><td>12</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:amethyst_block</td><td>30</td><td>No</td></tr>
 
 <tr align="center">
 <td>minecraft:terracotta</td><td>6</td><td>No</td></tr>
