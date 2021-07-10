@@ -29,6 +29,8 @@
 <td>minecraft:warped_stem</td><td>10</td></tr>
 </table>
 
+<h3>AutoSmelting Charcoal</h3>
+<p><b>Requires:</b> Crystal Axe in main hand. Turns logs into charcoal and cannot be combined with treefaller.</p>
 
 <h3>Abilities</h3>
 <table border="0" width="50%" cellpadding="2" class="wiki">
