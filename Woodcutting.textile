@@ -44,5 +44,5 @@
 <td>minecraft:haste</td><td>II</td><td>20</td></tr>
 
 <tr align="center">
-<td>TreeFaller</td><td>II</td><td>30</td></tr>
+<td>TreeFaller</td><td>N/A</td><td>30</td></tr>
 </table>
