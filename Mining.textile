@@ -161,6 +161,8 @@
 <td>minecraft:magma_block</td><td>6</td><td>No</td></tr>
 </table>
 
+<h3>Crystal Pickaxe Vein Miner:</h3>
+<p>When mining large veins of ores, this pickaxe can mine large veins without level 50 mining!</p>
 
 <h3>Abilities</h3>
 <table border="0" width="50%" cellpadding="2" class="wiki">
