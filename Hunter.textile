@@ -88,6 +88,9 @@
 <td>minecraft:wither</td><td>400</td><td>0.025</td></tr>
 </table>
 
+<h2>Custom Mob Drops (Crystal Tools)</h2>
+<p>Certain Mobs such as, "Zombie", "Skeleton", & "Creepers" drop Crystal Tools, very rarely.</p>
+
 <h2>Glowing Effect on Mobs</h2>
 <p>Radius Expands 10 levels by 5 block radius</p>
 <table border="0" width="50%" cellpadding="2" class="wiki">
