@@ -30,7 +30,7 @@
 </table>
 
 <h2>Instant Plant Growth</h2>
-<p>**Requires:** Crystal Pickaxe in main hand while standing on crops.</p>
+<p><b>Requires:</b> Crystal Pickaxe in main hand while standing on crops.</p>
 <table border="0" width="50%" cellpadding="2">
 <tr>
 <th>Minecraft ID</th><th>Exp Gained</th></tr>
