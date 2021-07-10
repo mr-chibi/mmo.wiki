@@ -29,6 +29,16 @@
 <td>minecraft:nether_warts</td><td>8</td></tr>
 </table>
 
+<h2>Instant Plant Growth</h2>
+<p>**Requires:** Crystal Pickaxe in main hand while standing on crops.</p>
+<table border="0" width="50%" cellpadding="2">
+<tr>
+<th>Minecraft ID</th><th>Exp Gained</th></tr>
+
+<tr align="center">
+<td>minecraft:wheat</td><td>33</td></tr>
+</table>
+
 <h2>Loot Tables</h2>
 <p>Farming now has requirements to get more crops with a chance of getting crops doubled!</p>
 
