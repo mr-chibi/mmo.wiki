@@ -1,4 +1,4 @@
-<h2>About Armor Types</h2>
+<h2>Tier Types:</h2>
 <p>For each armors there stats are randomized for each set. There's 4 tiers "Common", "Uncommon", "Rare", & "Legendary"!</p>
 <ul>
 <li>Common: Beginner Tier Items</li>
@@ -7,6 +7,7 @@
 <li>Legendary: Max Tier of stats on item / armor.</li>
 </ul>
 
+<h2>About Armor Types:</h2>
 <ul>
 <li>Leather: Lowest tier</li>
 <li>Chainmail: Beginner tier</li>
