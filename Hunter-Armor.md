@@ -4,6 +4,7 @@
 <li>Select, [Gamerules]</li>
 <li>Scroll up select, ["Enable Hunter Mobs"]</li>
 <li>Finally, Save Changes & Reload</li>
+<li>/reload</li>
 </ol>
 
 <h2>Tier Types:</h2>
