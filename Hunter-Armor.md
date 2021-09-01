@@ -1,3 +1,8 @@
+<h2>Types Of Armor:</h2>
+<ul>
+<li></li>
+</ul>
+
 <table width="100%" cellpadding="1%">
 <tr>
 <th colspan="4">Leather Armor Drops</th></tr>
