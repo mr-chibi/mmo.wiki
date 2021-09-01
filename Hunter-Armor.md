@@ -1,3 +1,11 @@
+<h2>How Do I enable this feat?</h2>
+<ul>
+<ol>/trigger mmo_menu</ol>
+<ol>Select, [Gamerules]</ol>
+<ol>Scroll up select, ["Enable Hunter Mobs"]</ol>
+<ol>Finally, Save Changes & Reload</ol>
+</ul>
+
 <h2>Tier Types:</h2>
 <p>For each armors there stats are randomized for each set. There's 4 tiers "Common", "Uncommon", "Rare", & "Legendary"!</p>
 <ul>
