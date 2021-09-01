@@ -1,6 +1,19 @@
-<h2>Types Of Armor:</h2>
+<h2>About Armor Types</h2>
+<p>For each armors there stats are randomized for each set. There's 4 tiers "Common", "Uncommon", "Rare", & "Legendary"!</p>
 <ul>
-<li></li>
+<li>Common: Beginner Tier Items</li>
+<li>Uncommon: Common, but just different by a little.</li>
+<li>Rare: Higher Stats on the armor or item.</li>
+<li>Legendary: Max Tier of stats on item / armor.</li>
+</ul>
+
+<ul>
+<li>Leather: Lowest tier</li>
+<li>Chainmail: Beginner tier</li>
+<li>Iron: Basic tier</li>
+<li>Gold: Middle tier</li>
+<li>Diamond: Strong tier</li>
+<li>Netherite: Highest tier</li>
 </ul>
 
 <table width="100%" cellpadding="1%">
