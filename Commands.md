@@ -6,6 +6,7 @@
 
 ### **Users Settings**
 * **/trigger mmo_user_setting** — Displays a list of settings to edit individally.
+* **/trigger quest_notify** — Enables / Disables Notifications from quests in chat.
 * **/trigger sound_settings** — Enables / Disables hearing MMO Sounds.
 * **/trigger hunter_settings** — Enables / Disables If your hunter level is 10 or more, mobs will glow around you in a radius.
 * **/trigger mining_settings** — Enables / Disables If your mining level is 30 or more, smelt mining which turns certain ores into ingots.
