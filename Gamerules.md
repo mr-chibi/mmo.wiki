@@ -10,6 +10,9 @@ To toggle the mmo gamerules do the follow commands below:
 * **Hunter Mobs** Disabled by default. 
 <br>_(Removes custom mobs from hunter)_
 
+## MMO Quests:
+* **Quests** Disabled by default. 
+
 ## Global Loot Gamerules:
 * **Excavation Loot** Enabled by default. 
 <br>_(Removes loot table while player is shoveling.)_
