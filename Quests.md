@@ -1,3 +1,6 @@
+<p>Doing Quest task and returning to quest villager will grant the Player loot / experience rewards!</p>
+
+## Quest Experience Chart:
 <table border="0" cellpadding="0">
 <tr>
 <th>Quest Name:</th><th>Objective:</th><th>EXP / Loot:</th></tr>
