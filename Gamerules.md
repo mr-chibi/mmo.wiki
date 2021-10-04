@@ -8,7 +8,7 @@ To toggle the mmo gamerules do the follow commands below:
 <br>_(Disabling this puts players hearts, back to default 20 health.)_
 
 * **Hunter Mobs** Disabled by default. 
-<br>_(Removes custom mobs from hunter)_
+<br>_(Enabling Adds, Custom Mobs, Loot Drops from mobs and custom recipes.)_
 
 ## MMO Quests:
 * **Quests** Disabled by default. 
