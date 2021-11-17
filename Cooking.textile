@@ -57,7 +57,9 @@
 <th>Minecraft ID</th><th>Recipe Unlock ID:</th><th>Type</th><th>Level</th></tr>
 
 <tr align="center">
-<td>minecraft:zombie_flesh</td><td>minecraft:leather</td><td>Furnace</td><td>10</td>
+<td>minecraft:zombie_flesh</td><td>minecraft:leather</td><td>Furnace</td><td>10</td></tr>
+
+<tr align="center">
 <td>minecraft:nether_wart_block</td><td>minecraft:nether_wart</td><td>Crafting Table</td><td>15</td>
 </tr>
 </table>
