@@ -3,6 +3,7 @@
 * **/trigger mmo_menu** - Displays a list a menu of options such as, "[Help], [Statistics], [Settings], [Gamerules]"
 * **/trigger mmo_stats** - Displays a list of players experience for each skill set.
 * **/trigger mmo_user_setting** - Displays a list of settings for user to enable such as, "[Sounds], [Hunter], [Mining], [Exp]"
+* **/trigger mmo_reward** - Grants player a reward from MMO Quests. Can only be toggled once, Player has leveled up!"
 
 ### **Users Settings**
 * **/trigger mmo_user_setting** — Displays a list of settings to edit individally.
