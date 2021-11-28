@@ -12,17 +12,17 @@
 <h3>Magic Experience</h3>
 <table border="0" cellpadding="0">
 <tr>
-<th>Spells</th><th>Exp Gained</th><th>Level</th></tr>
+<th>Spells</th><th>Exp Gained</th><th>Level</th><th>Duration</th></tr>
 
 <tr align="center">
-<td>Healing Spell</td><td>40</td><td>1</td></tr>
+<td>Healing Spell</td><td>40</td><td>1</td><td>600 ticks</td></tr>
 
 <tr align="center">
-<td>Iron Golem</td><td>25</td><td>1</td></tr>
+<td>Iron Golem</td><td>25</td><td>1</td><td>600 ticks</td></tr>
 
 <tr align="center">
-<td>Evoker Fangs</td><td>65</td><td>3</td></tr>
+<td>Evoker Fangs</td><td>65</td><td>3</td><td>400 ticks</td></tr>
 
 <tr align="center">
-<td>Summon Lightning</td><td>75</td><td>5</td></tr>
+<td>Summon Lightning</td><td>75</td><td>5</td><td>400 ticks</td></tr>
 </table>
