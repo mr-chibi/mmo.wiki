@@ -18,7 +18,7 @@
 <td>Healing Spell</td><td>40</td><td>1</td></tr>
 
 <tr align="center">
-<td>Healing Spell</td><td>25</td><td>1</td></tr>
+<td>Iron Golem</td><td>25</td><td>1</td></tr>
 
 <tr align="center">
 <td>Evoker Fangs</td><td>65</td><td>3</td></tr>
