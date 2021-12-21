@@ -17,6 +17,21 @@
 <td>minecraft:scrap</td><td>30</td><td>1920</td></tr>
 </table>
 
+<h2>Smithing Recipes</h2>
+<table border="0" width="50%" cellpadding="2" class="wiki">
+<tr>
+<th>Minecraft Recipe</th><th>Level</th></tr>
+
+<tr align="center">
+<td>minecraft:iron_block</td><td>5</td></tr>
+
+<tr align="center">
+<td>minecraft:copper_block</td><td>10</td></tr>
+
+<tr align="center">
+<td>minecraft:gold_block</td><td>15</td></tr>
+</table>
+
 <h2>Smithing Crafting armor</h2>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
