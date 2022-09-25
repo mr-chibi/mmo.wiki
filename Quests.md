@@ -1,3 +1,13 @@
+## Enable Quest Villagers:
+<p>Do the following below if you're a server operator (OP), or in singleplayer:</p>
+<ul>
+<li>type in the command, "/trigger mmo_menu"</li>
+<li>Scroll and find the the "gamerule [Enable Quests]"</li>
+<li>type in the command, "/trigger mmo_menu"</li>
+<li>Next, Select [Create Quests]</li>
+<li>Lastly stand next to "MMO Quest Villager" and click "[Edit Quests]" you can enable which quests you want villager to have! There renewable once done.</li> 
+</ul>
+
 <p>Doing Quest task and returning to quest villager will grant the Player loot / experience rewards!</p>
 
 ## Quest Experience Chart:
