@@ -39,6 +39,7 @@
 </table>
 
 <h2>Smithing Crafting armor</h2>
+<p>Crafting armor will gain you smithing experience</p>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
 <th>Minecraft ID</th><th>Exp Gained</th></tr>
