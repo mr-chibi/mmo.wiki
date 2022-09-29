@@ -18,12 +18,18 @@
 </table>
 
 <h2>Smithing Recipes</h2>
+<p>Theses Recipes can only be used in a <b>"minecraft:furance"</b> Not "minecraft:blast_furnace"!
+<br>You can turn <b>Raw Blocks</b> such as (Raw Iron Block, Raw Copper Block, and Raw Gold Block) into <b>(Iron Block, Copper Block, and Gold Block)</b></p>
+
+<p>Just place <b>"Raw Block"</b> into "minecraft:furnace" and it will smelt it super quickly into a block!</p>
+
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
 <th>Minecraft Recipe</th><th>Level</th></tr>
 
 <tr align="center">
-<td>minecraft:iron_block</td><td>5</td></tr>
+<td>minecraft:iron_block</td><td>5</td>
+</tr>
 
 <tr align="center">
 <td>minecraft:copper_block</td><td>10</td></tr>
