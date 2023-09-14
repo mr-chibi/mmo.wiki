@@ -7,6 +7,11 @@
 * 💎 = Crystal Ingot
 * 🟫 = Stick 
 
+### How do I custom crafting?
+1. Craft a "minecraft:dropper"
+2. Place the "minecraft:dropper"
+3. Right click, and use recipes below referenced. ⬇️ 
+
 **Crystal Ingot Recipe:**
 > Custom Ingots used to craft Crystal Tools.
 <table cellpadding="2" border="1">
