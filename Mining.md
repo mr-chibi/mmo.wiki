@@ -1,6 +1,7 @@
-<p>When holding a pickaxe in your hands and mining stones, ores, & other blocks you'll gain experience.</p>
-<h3>Overworld Dimension Ores:</h3>
 <table border="0" cellpadding="2">
+<tr align="center">
+<th colspan="3">Overworld Dimension Ores:</th></tr>
+
 <tr>
 <th>Minecraft ID</th><th>Exp Gained</th><th>Auto Smelt</th></tr>
 
