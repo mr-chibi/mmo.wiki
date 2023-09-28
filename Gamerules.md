@@ -3,16 +3,6 @@ To toggle the mmo gamerules do the follow commands below:
 1. /trigger mmo_menu
 2. Select, [Gamerules] (Servers OP's can only access this command):
 
-## Global Gamerules:
-* **Hard Mode** Disabled by default. 
-<br>_(Disabling this puts players hearts, back to default 20 health.)_
-
-* **Hunter Mobs** Disabled by default. 
-<br>_(Enabling Adds, Custom Mobs, Loot Drops from mobs and custom recipes.)_
-
-## MMO Quests:
-* **Quests** Disabled by default. 
-
 ## Global Loot Gamerules:
 * **Excavation Loot** Enabled by default. 
 <br>_(Removes loot table while player is shoveling.)_
