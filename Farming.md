@@ -1,4 +1,4 @@
-<p>Planting or havesting plants gains the player experience.</p>
+<p>Auto Planting, Regular Planting, or Havesting plants gains the player experience.</p>
 
 <table border="0" width="50%" cellpadding="2">
 <tr>
@@ -27,6 +27,9 @@
 
 <tr align="center">
 <td>minecraft:nether_warts</td><td>8</td></tr>
+
+<tr align="center">
+<td>minecraft:torchflower_seeds</td><td>8</td></tr>
 </table>
 
 <h2>Instant Plant Growth</h2>
