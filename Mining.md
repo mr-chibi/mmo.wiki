@@ -158,6 +158,12 @@
 
 <tr align="center">
 <td>minecraft:magma_block</td><td>6</td><td>No</td></tr>
+
+<tr align="center">
+<th colspan="3">The End Dimension Ores</th></tr>
+
+<tr align="center">
+<td>minecraft:end_stone</td><td>8</td><td>No</td></tr>
 </table>
 
 <h3>Crystal Pickaxe Vein Miner:</h3>
