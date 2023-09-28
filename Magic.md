@@ -1,28 +1,23 @@
-<h3>How to enable magic?</h3>
-<ul>
-<li>Hold a "minecraft:book" on your offhand and "minecraft:fungus_on_a_stick" in your mainhand.</li>
-<li>Then Select spell in chat and right click!</li>
-</ul>
+<h2>What's MMO Magic?</h2>
+<p>It was a experimental feature! Now it's coming soon in 1.20.2!</p>
 
-<h3>Does Spells have cooldowns?</h3>
-<ul>
-<li>Yes, spells have cooldowns foreach spell! They can only be casted one at a time even if you switch spells the cooldown must be complete before you can cast another spell!</li>
-</ul>
-
-<h3>Magic Experience</h3>
-<table border="0" cellpadding="0">
-<tr>
-<th>Spells</th><th>Exp Gained</th><th>Level</th><th>Duration</th></tr>
+<table cellpadding="2" border="1">
+<tr align="center">
+<th>Glyphs</th><th>Description</th><th>Biome/Dimension</th><th>Block</th></tr>
 
 <tr align="center">
-<td>Healing Spell</td><td>40</td><td>1</td><td>600 ticks</td></tr>
+<td>Flame</td><td>N/A</td><td>The Nether</td><td>Netherrack</td></tr>
 
 <tr align="center">
-<td>Iron Golem</td><td>25</td><td>1</td><td>600 ticks</td></tr>
+<td>Water</td><td>N/A</td><td>Swamp</td><td>Clay</td></tr>
 
 <tr align="center">
-<td>Evoker Fangs</td><td>65</td><td>3</td><td>400 ticks</td></tr>
+<td>Nature</td><td>Causes Plants Growth</td><td>Underground</td><td>Deepslate</td></tr>
 
 <tr align="center">
-<td>Summon Lightning</td><td>75</td><td>5</td><td>400 ticks</td></tr>
+<td>Wind</td><td>N/A</td><td>Jagged Peaks</td><td>Stone</td></tr>
 </table>
+
+## Magic Glyphs Functionality:
+- Player holding "minecraft:brush" in mainhand and right clicking, a crop. 
+<br>**Nature Glyph** in there inventory will cause plant to grow and remove 5 nature glyphs from their inventory.
