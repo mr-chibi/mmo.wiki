@@ -8,6 +8,9 @@
 <th>Glyphs</th><th>Description</th><th>Biome/Dimension</th><th>Block</th></tr>
 
 <tr align="center">
+<td>Time</td><td>N/A</td><td>The End</td><td>End Stone</td></tr>
+
+<tr align="center">
 <td>Flame</td><td>N/A</td><td>The Nether</td><td>Netherrack</td></tr>
 
 <tr align="center">
@@ -17,9 +20,13 @@
 <td>Nature</td><td>Causes Plants Growth</td><td>Underground</td><td>Deepslate</td></tr>
 
 <tr align="center">
-<td>Wind</td><td>N/A</td><td>Jagged Peaks</td><td>Stone</td></tr>
+<td>Wind</td><td>N/A</td><td>Underground</td><td>Andesite</td></tr>
 </table>
 
-## Magic Glyphs Functionality:
+## Magic Glyphs Full Growth Functionality:
 - Player holding "minecraft:brush" in mainhand and right clicking, a crop. 
 <br>**Nature Glyph** in there inventory will cause plant to grow and remove 5 nature glyphs from their inventory.
+
+## Magic Glyphs Custom Tree Spawning Functionality:
+- Player holding "minecraft:brush" in mainhand and right clicking, a ['oak sapling', 'birch sapling']. 
+<br>**Nature Glyph** & **Time Glyph** will generate new type of tree from glyphs removing 5 glyphs of each out there inventory once grown.
