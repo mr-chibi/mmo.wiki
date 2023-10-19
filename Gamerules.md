@@ -3,7 +3,7 @@ To toggle the mmo gamerules do the follow commands below:
 1. /trigger mmo_menu
 2. Select, [Gamerules] (Servers OP's can only access this command):
 
-## Global Loot Gamerules:
+## Global World Generation Rules:
 * **Excavation Loot** Enabled by default. 
 <br>_(Removes loot table while player is shoveling.)_
 
@@ -12,6 +12,9 @@ To toggle the mmo gamerules do the follow commands below:
 
 * **Hunter Loot** Enabled by default. 
 <br>_(Removes loot table while player is killing mobs.)_
+
+* **Custom Magic Trees** Enabled by default. 
+<br>_(Removes magic from spawning in custom trees.)_
 
 ## Global Abilities:
 * **Agility Ability** Enabled by default. 
