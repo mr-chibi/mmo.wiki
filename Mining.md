@@ -6,6 +6,9 @@
 <th>Minecraft ID</th><th>Exp Gained</th><th>Auto Smelt</th></tr>
 
 <tr align="center">
+<th colspan="3">Overworld Ores</th></tr>
+
+<tr align="center">
 <td>minecraft:coal_ore</td><td>7</td><td>No</td></tr>
 
 <tr align="center">
@@ -55,6 +58,15 @@
 <td>minecraft:deepslate_diamond_ore</td><td>24</td><td>No</td></tr>
 
 <tr align="center">
+<th colspan="3">Cave Stones</th></tr>
+
+<tr align="center">
+<td>minecraft:cobblestone</td><td>3</td><td>No</td></tr>
+
+<tr align="center">
+<td>minecraft:mossy_cobblestone</td><td>3</td><td>No</td></tr>
+
+<tr align="center">
 <td>minecraft:stone</td><td>6</td><td>No</td></tr>
 
 <tr align="center">
@@ -86,6 +98,9 @@
 
 <tr align="center">
 <td>minecraft:amethyst_block</td><td>30</td><td>No</td></tr>
+
+<tr align="center">
+<th colspan="3">Mesa Biome</th></tr>
 
 <tr align="center">
 <td>minecraft:terracotta</td><td>6</td><td>No</td></tr>
@@ -137,6 +152,9 @@
 
 <tr align="center">
 <td>minecraft:black_terracotta</td><td>6</td><td>No</td></tr>
+
+<tr align="center">
+<th colspan="3">Desert Biome</th></tr>
 
 <tr align="center">
 <td>minecraft:sandstone</td><td>6</td><td>No</td></tr>
