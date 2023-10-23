@@ -30,3 +30,7 @@
 ## Magic Glyphs Custom Tree Spawning Functionality:
 - Player holding "minecraft:brush" in mainhand and right clicking, a ['oak sapling', 'birch sapling']. 
 <br>**Nature Glyph** & **Time Glyph** will generate new type of tree from glyphs removing 5 glyphs of each out there inventory once grown.
+
+## Magic Cauldron Functionality:
+> Player throws certain glyphs into cauldron then, "right clicking" with brush to make items.
+- Temp recipe 1 flame & 1 water glyph to create, "**minecraft:obsidian**"
