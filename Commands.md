@@ -1,5 +1,8 @@
 # Server Operator Settings:
-* **/team join mmo_admin <username>** — Grant user access to MMO Gamerules & Admin Commands.
+**/team join mmo_admin <username>** — Grant user access to MMO Gamerules & Admin Commands.
+
+***
+
 * **/trigger mmo_gamerules** — Displays list of rules for admins to disable pack folders such as, "Worldgen" & "SkillTree".
 * **/trigger mmo_worldgen_gamerules** — Displays a list of worldgen folders for loot tables. Each loot can be disabled individually. 
 * **/trigger mmo_skilltree_gamerules** — Displays a list of skill folders for skill trees. Each skill tree can be disabled individually. 
