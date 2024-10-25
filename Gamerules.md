@@ -1,42 +1,25 @@
-## How to get to gamerules:
+# How to get to gamerules:
 To toggle the mmo gamerules do the follow commands below:
-1. /trigger mmo_menu
-2. Select, [Gamerules] (Servers OP's can only access this command):
+1. type, "/team join mmo_admin
+2. /trigger mmo_menu 
+3. Select, "**[Gamerules]**" menu or type, "**/trigger mmo_gamerules**"
 
-## Global World Generation Rules:
-* **Excavation Loot** Enabled by default. 
-<br>_(Removes loot table while player is shoveling.)_
+## MMO's Global Gamerules
+These rules control entire pack how things function in pack server owns can [disable/enable] for customization options.
+- World Generation, by default is enabled for block loot tables.
+- Skill Tree, by default is enabled for all skills.
+- Tool Upgrades, by default is enabled to upgrade player weapons/tools.
 
-* **Mining Loot** Enabled by default. 
-<br>_(Removes loot table while player is mining.)_
+### MMO's Worldgen Loot tables
+Server owners can disable loot individually so certain drops don't appear in game.
+- Excavation
+- Farming
+- Hunter
+- Magic
+- Mining
+ 
+### MMO's Skill tree
+Allows servers to disable/enable certain skills trees if they deem them overpowered for extra customization options.
 
-* **Hunter Loot** Enabled by default. 
-<br>_(Removes loot table while player is killing mobs.)_
-
-* **Custom Magic Trees** Enabled by default. 
-<br>_(Removes magic from spawning in custom trees.)_
-
-## Global Abilities:
-* **Agility Ability** Enabled by default. 
-<br>_(Removes abilities: ['speed'] if disabled.)_
-
-* **Attack Ability** Enabled by default. 
-<br>_(Removes abilities: ['strength'] if disabled.)_
-
-* **Defense Ability** Enabled by default. 
-<br>_(Removes abilities: ['resistance'] if disabled.)_
-
-* **Excavation Ability** Enabled by default. 
-<br>_(Removes abilities: ['haste'] if disabled.)_
-
-* **Fishing Ability** Enabled by default. 
-<br>_(Removes abilities: ['luck'] if disabled.)_
-
-* **Hunter Ability** Enabled by default. 
-<br>_(Removes abilities: ['glowing effect on mobs'] if disabled.)_
-
-* **Mining Ability** Enabled by default. 
-<br>_(Removes abilities: ['haste', 'smelt mining'] if disabled.)_
-
-* **Woodcutting Ability** Enabled by default. 
-<br>_(Removes abilities: ['haste'] if disabled.)_
+### MMO's Skill tree [Skills]
+Allows servers to disable/enable skill perks from skill tree if them also deem them too over powered.
