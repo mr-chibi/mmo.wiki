@@ -1,4 +1,5 @@
-<h2>Hunter Experience</h2>
+# Hunter Experience
+When player kills entities hunter level will increase.
 <table border="0" cellpadding="0">
 <tr>
 <th>Minecraft Mob</th><th>Exp Gained</th><th>Chance</th></tr>
@@ -86,10 +87,10 @@
 
 <tr align="center">
 <td>minecraft:wither</td><td>400</td><td>0.025</td></tr>
-</table>
 
-<h2>Custom Mob Drops (Crystal Tools)</h2>
-<p>Certain Mobs such as, "Zombie", "Skeleton", & "Creepers" drop Crystal Tools, very rarely.</p>
+<tr align="center">
+<td>minecraft:warden</td><td>600</td><td>0.025</td></tr>
+</table>
 
 <h2>Glowing Effect on Mobs</h2>
 <p>Radius Expands 10 levels by 5 block radius</p>
