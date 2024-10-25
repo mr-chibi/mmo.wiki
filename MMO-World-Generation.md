@@ -6,8 +6,11 @@
 * Killing certain mobs cause custom loot drops.
 * Mining, Shoveling, & Interactions cause custom loot.
 
-## What are glyphs?
-> There magical items spread through out the world. Holding magical properties players can use.
-
-If you like more information about it [[click here]](https://github.com/mr-chibi/mmo/wiki/Magic) for more information.
-
+### World Generation Mining Loot
+While mining "minecraft:stone" in the overworld. There's 1-500 chance player will get certain items from RNG pool.
+- Iron Nugget
+- Gold Nugget
+- Raw Iron
+- Raw Gold
+- Raw Copper
+- Amethyst Shard
