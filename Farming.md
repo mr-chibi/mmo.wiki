@@ -5,6 +5,9 @@
 <th>Minecraft ID</th><th>Exp Gained</th></tr>
 
 <tr align="center">
+<td>minecraft:composter</td><td>3</td></tr>
+
+<tr align="center">
 <td>minecraft:wheat</td><td>7</td></tr>
 
 <tr align="center">
@@ -24,6 +27,9 @@
 
 <tr align="center">
 <td>minecraft:beetroot</td><td>7</td></tr>
+
+<tr align="center">
+<td>minecraft:sugarcane</td><td>7</td></tr>
 
 <tr align="center">
 <td>minecraft:nether_warts</td><td>8</td></tr>
