@@ -3,7 +3,7 @@ Added new recipe spells into crafting table for magic.
 Spells can only be used while put in players **offhand** while brush in their main hands it does cost glyph ingredients to cast spells.
 
 - Added **Air Spell** - Summons a wind_charge for player to use and attack mobs.
-- Added **Cure Spell** - Heals player casting it.
+- Added **Cure Spell** - Heals player casting it regeneration for 5 seconds.
 - Added **Flame Spell** - Sets hostile mobs on fire.
 - Added **Lightning Spell** - Smites hostile mobs.
 - Added **Nature Spell** - Grows plants to fully grown!
