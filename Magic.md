@@ -8,7 +8,15 @@ Spells can only be used while put in players **offhand** while brush in their ma
 - Added **Lightning Spell** - Smites hostile mobs.
 - Added **Nature Spell** - Grows plants to fully grown!
 
-## Magic Experience Bar
+## Magic Glyph Locations
+Glyphs can be found all around the world in certain locations or interactions.
+- Water Glyph, can be found in "minecraft:swarmp", when player digs in [Grass Block, Dirt].
+- Wind Glyph, can be found in andesite while mining in caves.
+- Nature Glyph, can be found in deepslate underground while mining.
+- Time Glyph, can be **ONLY **found in the "minecraft:the_end" dimension while mining end_stone.
+- Flame Glpyh, can be **ONLY **found in the "minecraft:the_nether" dimension while mining netherrack.
+
+### Magic Experience Bar
 <table cellpadding=1 border=1>
 <tr>
 <th>Description</th><th>Experience</th></tr>
