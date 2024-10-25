@@ -17,7 +17,6 @@
 
 ### **Users Settings**
 * **/trigger sound_settings** — Enables / Disables hearing MMO Sounds.
-* **/trigger music_settings** — Enables / Disables hearing MMO Note block music.
 * **/trigger rng_render_settings** — Enables / Disables by default it's set to <b>3</b> and max is <b>5</b> just helps get better chances of RNG.
 * **/trigger hunter_settings** — Enables / Disables If your hunter level is 10 or more, mobs will glow around you in a radius.
 * **/trigger mining_settings** — Enables / Disables If your mining level is 30 or more, smelt mining which turns certain ores into ingots.
