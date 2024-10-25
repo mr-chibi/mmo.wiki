@@ -1,6 +1,15 @@
-# Magic Experience Bar
-<table cellpadding=1 border=1>
+# New Magic Spells
+Added new recipe spells into crafting table for magic.
+Spells can only be used while put in players **offhand** while brush in their main hands it does cost glyph ingredients to cast spells.
 
+- Added **Air Spell** - Summons a wind_charge for player to use and attack mobs.
+- Added **Cure Spell** - Heals player casting it.
+- Added **Flame Spell** - Sets hostile mobs on fire.
+- Added **Lightning Spell** - Smites hostile mobs.
+- Added **Nature Spell** - Grows plants to fully grown!
+
+## Magic Experience Bar
+<table cellpadding=1 border=1>
 <tr>
 <th>Description</th><th>Experience</th></tr>
 
@@ -22,3 +31,7 @@
 <tr align="center">
 <td>Builders Wand Use</td><td>3 exp per blocks placed</td></tr>
 </table>
+
+### Item Magnet
+Teleports items to player with magnet in their inventory at distance of 10 block range.
+- Recipe can be unlocked by holding "minecraft:brush" in players hand.
