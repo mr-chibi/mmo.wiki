@@ -8,13 +8,19 @@
 <td>minecraft:grass_block</td><td>7</td><td>True</td></tr>
 
 <tr align="center">
-<td>minecraft:dirt</td><td>7</td><td>True</td></tr>
-
-<tr align="center">
-<td>minecraft:coarse_dirt</td><td>7</td><td>False</td></tr>
+<td>minecraft:podzol</td><td>7</td><td>False</td></tr>
 
 <tr align="center">
 <td>minecraft:mycelium</td><td>7</td><td>False</td></tr>
+
+<tr align="center">
+<td>minecraft:dirt</td><td>7</td><td>True</td></tr>
+
+<tr align="center">
+<td>minecraft:clay</td><td>7</td><td>False</td></tr>
+
+<tr align="center">
+<td>minecraft:coarse_dirt</td><td>7</td><td>False</td></tr>
 
 <tr align="center">
 <td>minecraft:gravel</td><td>7</td><td>False</td></tr>
@@ -24,9 +30,6 @@
 
 <tr align="center">
 <td>minecraft:red_sand</td><td>7</td><td>False</td></tr>
-
-<tr align="center">
-<td>minecraft:podzol</td><td>7</td><td>False</td></tr>
 
 <tr align="center">
 <td>minecraft:soul_sand</td><td>7</td><td>False</td></tr>
