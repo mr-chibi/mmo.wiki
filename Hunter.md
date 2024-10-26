@@ -1,4 +1,4 @@
-# Hunter Experience
+> # Hunter Experience
 When player kills entities hunter level will increase.
 <table border="0" cellpadding="0">
 <tr>
@@ -92,7 +92,7 @@ When player kills entities hunter level will increase.
 <td>minecraft:warden</td><td>600</td><td>0.025</td></tr>
 </table>
 
-<h2>Glowing Effect on Mobs</h2>
+> ## Glowing Effect on Mobs
 <p>Radius Expands 10 levels by 5 block radius</p>
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr align="center">
