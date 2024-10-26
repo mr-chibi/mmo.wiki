@@ -1,4 +1,4 @@
-<h4>Cooking Experience</h4>
+> # Cooking Experience
 <p>Cooking in a furnace or Crafting items will help you gain Cooking Experience.</p>
 
 <table border="0" width="50%" cellpadding="2" class="wiki">
@@ -48,8 +48,7 @@
 <td>minecraft:suspicious_stew</td><td>20</td><td>1280</td></tr>
 </table>
 
-
-<h3>Cooking Unlocked Recipes</h3>
+> ## Cooking Unlocked Recipes
 <p>At a point in cooking you begin to start unlocking custom recipes in game.</p>
 
 <table border="0" width="50%" cellpadding="2">
@@ -65,7 +64,7 @@
 </table>
 
 
-<h3>Cooking Abilities</h3>
+> ### Cooking Abilities
 <p>Skills that can be obtained from cooking. Depending on type of foods player eats effects will be granted.</p>
 
 <table border="0" width="50%" cellpadding="2">
