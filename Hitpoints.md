@@ -1,5 +1,5 @@
-<h1>Upcoming Changes</h1>
-<p>Hitpoints has changed, now they involve the player damage mobs such as, "Attack"!
+> # Upcoming Changes
+<p>Hitpoints has changed, now they involve the player damage mobs such as, "Attack"! <br>
 The old way was insufficient and way to hard for players' to gain experience.</p>
 
 <table border="0" width="50%" cellpadding="2">
