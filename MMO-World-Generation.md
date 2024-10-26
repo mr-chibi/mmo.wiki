@@ -1,5 +1,5 @@
-## What is MMO World Generation?
-> It's custom world generation. Player's can interact with tools and have custom things drop or even grow.
+> # What is MMO World Generation?
+It's custom world generation. Player's can interact with tools and have custom things drop or even grow.
 
 > ## What's included in "new" generation?
 * New Custom Trees that can be spawned using new mechanic called, "glyphs".
