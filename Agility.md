@@ -1,3 +1,4 @@
+> # Agility
 <p>Introducing Agility! When walking or sprinting certain amount of distance player will gain experience from agility!</p>
 
 <table border="0" width="50%" cellpadding="2">
@@ -11,7 +12,7 @@
 <td>2500</td><td>Sprinting</td><td>75</td></tr>
 </table>
 
-<h2>Abilities</h2>
+> ## Abilities Perks
 <table border="0" width="50%" cellpadding="2">
 <tr>
 <th>Effect</th><th>Amplifer</th><th>Level Requirements</th></tr>
