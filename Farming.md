@@ -38,7 +38,7 @@
 <td>minecraft:torchflower_seeds</td><td>8</td></tr>
 </table>
 
-<h2>How new mechanics work 1.20.2+</h2>
+> ## How new mechanics work 1.20.2+
 <p>Added Auto Replanting for farming. For example, hold "minecraft:carrot" as your main hands "selected" and it will remove and plant automaticly.</p>
 
 <ul>
@@ -48,7 +48,7 @@
 <li> 4. Reason why crop disappears out player's inventory is cause "crop" went into player's "mainhand" which toggles automatic planting. If it wasn't in "selected item slot" be able pickup normally.</li>
 </ul>
 
-<h2>Instant Plant Growth</h2>
+> ### Instant Plant Growth
 <p><b>Requires:</b> Crystal Hoe in main hand while standing on crops.</p>
 <table border="0" width="50%" cellpadding="2">
 <tr>
@@ -58,7 +58,7 @@
 <td>minecraft:wheat</td><td>33</td></tr>
 </table>
 
-<h2>Loot Tables</h2>
+> ### Loot Tables
 <p>Farming now has requirements to get more crops with a chance of getting crops doubled!</p>
 
 <table border="0" width="50%" cellpadding="2">
