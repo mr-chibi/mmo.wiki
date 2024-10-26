@@ -184,10 +184,10 @@
 <td>minecraft:end_stone</td><td>8</td><td>No</td></tr>
 </table>
 
-<h3>Crystal Pickaxe Vein Miner:</h3>
+> ### Crystal Pickaxe Vein Miner
 <p>When mining large veins of ores, this pickaxe can mine large veins without level 50 mining!</p>
 
-<h3>Abilities</h3>
+> ### Abilities
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
 <th>Effect</th><th>Amplifer</th><th>Level</th></tr>
