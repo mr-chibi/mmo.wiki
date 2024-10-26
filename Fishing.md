@@ -1,10 +1,10 @@
-<h2>Fishing Effects</h2>
+> # Fishing Effects
 <p>
 Removed loot tables from fishing (No, one like the loot tables due amount of comments received about it.)<br />
 More Fish you catch more experience you will gain. Just keep fish in your Inventory and more EXP will be gained.
 </p>
 
-<h2>Fishing Effects</h2>
+> ## Fishing Effects
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr align="center">
 <th>Effect</th><th>Amplifer</th><th>Requirement Level</th></tr>
