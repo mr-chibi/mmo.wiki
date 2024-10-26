@@ -36,7 +36,7 @@
 </table>
 
 
-<h3>Loot Tables</h3>
+> ## Loot Tables
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
 <th>Minecraft ID</th><th>Condition</th><th>Chance</th></tr>
@@ -48,7 +48,7 @@
 <td>minecraft:diamond</td><td>Random Chance</td><td>0.0010</td></tr>
 </table>
 
-<h3>Abilities</h3>
+> ### Abilities
 <table border="0" width="50%" cellpadding="2" class="wiki">
 <tr>
 <th>Effect</th><th>Amplifer</th><th>Level</th></tr>
