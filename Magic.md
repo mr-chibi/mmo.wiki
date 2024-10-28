@@ -15,6 +15,7 @@ Glyphs can be found all around the world in certain locations or interactions.
 - Nature Glyph, can be found in deepslate underground while mining.
 - Time Glyph, can be **ONLY **found in the "minecraft:the_end" dimension while mining end_stone.
 - Flame Glpyh, can be **ONLY **found in the "minecraft:the_nether" dimension while mining netherrack.
+- Healing Glyph, can be found when interacting with "minecraft:composter" for certain farming items.
 
 > ### Magic Experience Bar
 <table cellpadding=1 border=1>
