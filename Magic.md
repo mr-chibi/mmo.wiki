@@ -1,6 +1,6 @@
 > # New Magic Spells
 Added new recipe spells into crafting table for magic.
-Spells can only be used, when **SPELL BOOK** is in their **mainhand** & **brush** is in their **offhand**!
+Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **brush** is in their **offhand**!
 
 - Added **Air Spell** - Summons a wind_charge for player to use and attack mobs.
 - Added **Cure Spell** - Heals player casting it regeneration for 5 seconds.
