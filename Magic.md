@@ -12,7 +12,7 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 If you need more information about recipes for Glyphs [Click here](https://github.com/mr-chibi/mmo/wiki/recipes) !!
 <table cellpadding=1 border=1>
 <tr>
-<th>Spell Type</th><th>description</th><th>Glyphs</th><th>Spell Book Required</th></tr>
+<th>Spell Type</th><th>Description</th><th>Glyphs</th><th>Spell Book Required</th></tr>
 
 <tr align="center">
 <td>Nature Time Spell</td>
