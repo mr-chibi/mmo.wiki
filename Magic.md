@@ -8,7 +8,50 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 - Added **Lightning Spell** - Smites hostile mobs.
 - Added **Nature Spell** - Grows plants to fully grown!
 
-> ## Magic Glyph Locations
+> ## Magic Glyph Consumption
+If you need more information about recipes for Glyphs [Click here](https://github.com/mr-chibi/mmo/wiki/recipes) !!
+<table cellpadding=1 border=1>
+<tr>
+<th>Spell Type</th><th>description</th><th>Glyphs</th><th>Spell Book Required</th></tr>
+
+<tr align="center">
+<td>Nature Time Spell</td>
+<td>When using brush and holding glyphs in inventory will spawn ancient trees at random varients.</td>
+<td>5 time glyphs, 5 nature glyph</td>
+<td>No</td></tr>
+
+<tr align="center">
+<td>Nature Spell</td>
+<td>Full growths plants</td>
+<td>5 nature glyphs</td>
+<td>Yes</td></tr>
+
+<tr align="center">
+<td>Flame Spell</td>
+<td>Sets hostile mobs on fire.</td>
+<td>1 flame glyph</td>
+<td>Yes</td></tr>
+
+<tr align="center">
+<td>Wind Spell</td>
+<td>Creates a breeze wind spell.</td>
+<td> 1 wind glyph</td>
+<td>Yes</td></tr>
+
+<tr align="center">
+<td>Lightning Spell</td>
+<td>Summons lightning from the sky to smite hostile mobs.</td>
+<td>1 wind glyph, 1 flame glyph, 1 water glyph</td>
+<td>Yes</td></tr>
+
+<tr align="center">
+<td>Healing Spell</td>
+<td>Heals yourself with regeneration for 5 seconds.</td>
+<td>1 healing glyph</td>
+<td>Yes</td></tr>
+</table>
+
+> ### Magic Glyph Locations
 Glyphs can be found all around the world in certain locations or interactions.
 - Water Glyph, can be found in "minecraft:swamp", when player digs in [Grass Block, Dirt].
 - Wind Glyph, can be found in andesite while mining in caves.
