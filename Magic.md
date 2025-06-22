@@ -8,7 +8,55 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 - Added **Lightning Spell** - Smites hostile mobs.
 - Added **Nature Spell** - Grows plants to fully grown!
 
-> ## Magic Glyph Consumption
+> ## Magic Glyph Mob Drops (Coming soon)
+<table cellpadding=1 border=1>
+<tr>
+<th>Mob Type</th><th>Glpyh Type</th></tr>
+
+<tr align="center">
+<td>N/A</td><td>Water</td></tr>
+
+<tr align="center">
+<td>Skeleton</td><td>Wind</td></tr>
+
+<tr align="center">
+<td>Zombie</td><td>Nature</td></tr>
+
+<tr align="center">
+<td>N/A</td><td>Flame</td></tr>
+
+<tr align="center">
+<td>Enderman</td><td>Time</td></tr>
+
+<tr align="center">
+<td>Witch</td><td>Healing</td></tr>
+</table>
+
+> ### Magic Glyph Locations
+<table cellpadding=1 border=1>
+<tr>
+<th>Location</th><th>Block Type</th><th>Glpyh Type</th></tr>
+
+<tr align="center">
+<td>minecraft:swamp</td><td>grass/dirt</td><td>Water</td></tr>
+
+<tr align="center">
+<td>Underground</td><td>andesite</td><td>Wind</td></tr>
+
+<tr align="center">
+<td>Underground</td><td>deepslate</td><td>Nature</td></tr>
+
+<tr align="center">
+<td>minecraft:the_nether</td><td>netherrack</td><td>Flame</td></tr>
+
+<tr align="center">
+<td>minecraft:the_end</td><td>end_stone</td><td>Time</td></tr>
+
+<tr align="center">
+<td>anywhere</td><td>composter</td><td>Healing</td></tr>
+</table>
+
+> ### Magic Glyph Consumption
 If you need more information about recipes for Glyphs [Click here](https://github.com/mr-chibi/mmo/wiki/recipes) !!
 <table cellpadding=1 border=1>
 <tr>
@@ -49,39 +97,6 @@ If you need more information about recipes for Glyphs [Click here](https://githu
 <td>Heals yourself with regeneration for 5 seconds.</td>
 <td>1 healing glyph</td>
 <td>Yes</td></tr>
-</table>
-
-> ### Magic Glyph Locations
-Glyphs can be found all around the world in certain locations or interactions.
-- Water Glyph, can be found in "minecraft:swamp", when player digs in [Grass Block, Dirt].
-- Wind Glyph, can be found in andesite while mining in caves.
-- Nature Glyph, can be found in deepslate underground while mining.
-- Time Glyph, can be **ONLY** found in the "minecraft:the_end" dimension while mining end_stone.
-- Flame Glpyh, can be **ONLY** found in the "minecraft:the_nether" dimension while mining netherrack.
-- Healing Glyph, can be found when interacting with "minecraft:composter" for certain farming items.
-
-> ### Magic Experience Bar
-<table cellpadding=1 border=1>
-<tr>
-<th>Description</th><th>Experience</th></tr>
-
-<tr align="center">
-<td>Custom Tree Growth</td><td>25</td></tr>
-
-<tr align="center">
-<td>Flame Spell</td><td>25</td></tr>
-
-<tr align="center">
-<td>Wind Spell</td><td>15</td></tr>
-
-<tr align="center">
-<td>Lightning Spell</td><td>15</td></tr>
-
-<tr align="center">
-<td>Healing Spell</td><td>10</td></tr>
-
-<tr align="center">
-<td>Builders Wand Use</td><td>3 exp per blocks placed</td></tr>
 </table>
 
 > ### Builders Wand
