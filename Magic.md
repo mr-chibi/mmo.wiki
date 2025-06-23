@@ -23,7 +23,7 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 <td>Zombie</td><td>Nature</td></tr>
 
 <tr align="center">
-<td>N/A</td><td>Flame</td></tr>
+<td>Creeper</td><td>Flame</td></tr>
 
 <tr align="center">
 <td>Enderman</td><td>Time</td></tr>
