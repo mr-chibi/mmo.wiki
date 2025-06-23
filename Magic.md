@@ -14,7 +14,7 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 <th>Mob Type</th><th>Glpyh Type</th></tr>
 
 <tr align="center">
-<td>N/A</td><td>Water</td></tr>
+<td>Drown</td><td>Water</td></tr>
 
 <tr align="center">
 <td>Skeleton</td><td>Wind</td></tr>
