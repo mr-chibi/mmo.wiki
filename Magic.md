@@ -8,7 +8,7 @@ Spells can only be used, when **SPELL BOOK** is in player's **mainhand** & **bru
 - Added **Lightning Spell** - Smites hostile mobs.
 - Added **Nature Spell** - Grows plants to fully grown!
 
-> ## Magic Glyph Mob Drops (Coming soon)
+> ## Magic Glyph Mob Drops
 <table cellpadding=1 border=1>
 <tr>
 <th>Mob Type</th><th>Glpyh Type</th></tr>
